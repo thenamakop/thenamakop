@@ -38,72 +38,22 @@ fun_fact: "Still, to this day, trying to exit Neovim 🥲"
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### [flakeverdict](https://github.com/thenamakop/flakeverdict)
-
-**Find the tests that lie.** Reads the JUnit XML of any test runner, tells flaky tests from broken ones and says how sure it is. A CLI and a GitHub Action, with no server to run. [Measured on 420 labeled tests](https://github.com/thenamakop/flakeverdict/blob/master/docs/EVALUATION.md).
-
-`TypeScript` `Node.js` `GitHub Actions`
-
-[npm](https://www.npmjs.com/package/@thenamakop/flakeverdict) · [Marketplace](https://github.com/marketplace/actions/flakeverdict)
-
-</td>
-<td width="50%" valign="top">
-
-### [MoodMarble](https://github.com/thenamakop/MoodMarble)
-
-**Anonymous mood tracking for workplaces.** A privacy-first mobile app where people log how they feel at work without putting their name on it. I was the lead developer, during my internship at BytePX Technologies.
-
-`React Native` `Expo` `Fastify` `PostgreSQL` `Redis`
-
-</td>
+<td width="50%"><a href="https://github.com/thenamakop/flakeverdict"><img src="https://github-readme-stats-thenamak.vercel.app/api/pin/?username=thenamakop&amp;repo=flakeverdict&amp;theme=github_dark&amp;hide_border=false&amp;border_color=00FF41&amp;bg_color=0D1117&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=c9d1d9&amp;description_lines_count=3" width="100%" alt="flakeverdict"/></a></td>
+<td width="50%"><a href="https://github.com/thenamakop/MoodMarble"><img src="https://github-readme-stats-thenamak.vercel.app/api/pin/?username=thenamakop&amp;repo=MoodMarble&amp;theme=github_dark&amp;hide_border=false&amp;border_color=00FF41&amp;bg_color=0D1117&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=c9d1d9&amp;description_lines_count=3" width="100%" alt="MoodMarble"/></a></td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### [STELMAR Voice Workbench](https://github.com/thenamakop/stelmar_voice_workbench)
-
-**Offline speech-to-text for a conference.** Transcribes talks with open-weight Whisper, fully offline. It follows speakers who switch between English and Hindi mid-sentence, and records every talk as a backup.
-
-`Rust` `Tauri 2` `React` `Python` `Whisper`
-
-</td>
-<td width="50%" valign="top">
-
-### [TokenTally](https://github.com/thenamakop/tokentally)
-
-**A local-first usage tracker for Claude Code.** Plan limits, tokens and API-equivalent value in a command line, a status line and a tray widget for Windows, with a Linux beta. It sends nothing out.
-
-`TypeScript` `Rust` `Tauri 2` `React`
-
-[npm](https://www.npmjs.com/package/@thenamakop/tokentally)
-
-</td>
+<td width="50%"><a href="https://github.com/thenamakop/stelmar_voice_workbench"><img src="https://github-readme-stats-thenamak.vercel.app/api/pin/?username=thenamakop&amp;repo=stelmar_voice_workbench&amp;theme=github_dark&amp;hide_border=false&amp;border_color=00FF41&amp;bg_color=0D1117&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=c9d1d9&amp;description_lines_count=3" width="100%" alt="stelmar_voice_workbench"/></a></td>
+<td width="50%"><a href="https://github.com/thenamakop/tokentally"><img src="https://github-readme-stats-thenamak.vercel.app/api/pin/?username=thenamakop&amp;repo=tokentally&amp;theme=github_dark&amp;hide_border=false&amp;border_color=00FF41&amp;bg_color=0D1117&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=c9d1d9&amp;description_lines_count=3" width="100%" alt="tokentally"/></a></td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### [BonVoyage](https://github.com/thenamakop/BonVoyage)
-
-**Group trips, decided together.** Rules out the places a group can't do, ranks the rest by how well they suit everyone, and builds costed packages with a day-wise itinerary. A course project by a team of four; I built the application.
-
-`React` `Express` `PostgreSQL` `Gemini API`
-
-[Live app](https://bonvoyage-orpin.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### [CrashCue](https://github.com/thenamakop/CrashCue)
-
-**Hear your build break.** A Windows-first CLI and VS Code extension that plays a sound when a terminal command fails. No telemetry, no network calls.
-
-`TypeScript` `Node.js` `PowerShell`
-
-[npm](https://www.npmjs.com/package/crashcue) · [VS Code extension](https://marketplace.visualstudio.com/items?itemName=thenamakop.crashcue-vscode)
-
-</td>
+<td width="50%"><a href="https://github.com/thenamakop/BonVoyage"><img src="https://github-readme-stats-thenamak.vercel.app/api/pin/?username=thenamakop&amp;repo=BonVoyage&amp;theme=github_dark&amp;hide_border=false&amp;border_color=00FF41&amp;bg_color=0D1117&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=c9d1d9&amp;description_lines_count=3" width="100%" alt="BonVoyage"/></a></td>
+<td width="50%"><a href="https://github.com/thenamakop/CrashCue"><img src="https://github-readme-stats-thenamak.vercel.app/api/pin/?username=thenamakop&amp;repo=CrashCue&amp;theme=github_dark&amp;hide_border=false&amp;border_color=00FF41&amp;bg_color=0D1117&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=c9d1d9&amp;description_lines_count=3" width="100%" alt="CrashCue"/></a></td>
 </tr>
 </table>
 
